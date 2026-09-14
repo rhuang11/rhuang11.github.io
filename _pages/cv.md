@@ -12,16 +12,17 @@ redirect_from:
 
 Education
 ======
-* B.S. in Computer Science and Economics (minor in Mathematics) with Distinction and Honors, University of North Carolina at Chapel Hill, 2026 (expected)
+* Ph.D. in Management (Finance), Cornell University, 2031 (expected)
+* B.S. in Computer Science and B.S. in Economics (minor in Mathematics), with Highest Honors and Distinction, University of North Carolina at Chapel Hill, 2026
 
 Research Experience
 ======
-* **2025: University of North Carolina at Chapel Hill**
+* **2025&ndash;2026: University of North Carolina at Chapel Hill**
   * Senior Honors Thesis, Department of Economics
-    
+
 * **2024: University of North Carolina at Greensboro**
-  * NSF REU Research Internship, Department of Computer Science
-  
+  * NSF REU Research Internship (GraLNA), Department of Computer Science
+
 * **2023: University of North Carolina at Chapel Hill**
   * Research Assistant, Department of Economics
   
@@ -46,5 +47,7 @@ Skills
 
 Honors & Awards
 ======
+* Best Undergraduate Honors Thesis in Economics (co-winner), Department of Economics, University of North Carolina at Chapel Hill, 2026
+* Conference Travel Grant, Department of Economics, University of North Carolina at Chapel Hill, 2026
 * Phi Beta Kappa
 * Dean's List

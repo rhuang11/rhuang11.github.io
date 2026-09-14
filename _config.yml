@@ -12,14 +12,14 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Home"
 title_separator          : "-"
 name                     : &name "Ryan Huang"
-description              : &description "Hi! My name is Ryan Huang and I am currently a undergraduate student at the University of North Carolina at Chapel Hill studying Computer Science and Economics..."
+description              : &description "Hi! My name is Ryan Huang and I am a PhD student in Finance at the Cornell SC Johnson College of Business, working on empirical asset pricing, macrofinance, and machine learning."
 url                      : https://rhuang11.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "rhuang11/rhuang11.github.io"
 
 # SEO Keywords
-keywords                 : "ryan huang, unc, computer science, economics, finance, greensboro, nc, usa"
+keywords                 : "ryan huang, cornell, johnson, finance phd, asset pricing, macrofinance, machine learning, esg, unc chapel hill, ithaca, ny, usa"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -29,11 +29,11 @@ author:
   avatar           : "profile.png"
   name             : "Ryan Huang"
   pronouns         : # example: "she/her"  
-  bio              : "Undergraduate Student"
-  location         : "Chapel Hill, NC"
-  employer         : "UNC Chapel Hill"
+  bio              : "PhD Student in Finance"
+  location         : "Ithaca, NY"
+  employer         : "Cornell University"
   uri              : # URL
-  email            : "rhuang1@unc.edu"
+  email            : "rh772@cornell.edu"
 
   # Academic websites
   academia         : # URL
@@ -43,7 +43,7 @@ author:
   impactstory      : # URL
   orcid            : # Add your ORCID if you have one
   semantic         : # URL
-  ssrn             : # URL
+  ssrn             : "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6835039"
   pubmed           : 
   researchgate     : # URL
   scopus           : # URL
@@ -153,7 +153,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           : "Undergraduate student at UNC Chapel Hill studying Computer Science and Economics with research focus on computational finance and ESG asset pricing"
+og_description           : "PhD student in Finance at Cornell SC Johnson, researching empirical asset pricing, macrofinance, and machine learning methods for financial markets"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

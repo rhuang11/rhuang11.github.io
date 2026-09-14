@@ -2,7 +2,7 @@
 title: "Daily Market Return Prediction with Transformer"
 collection: presentations
 date: 2026-05-21
-venue: "15th International Conference of the Financial Engineering and Banking Society (FEBS)"
+venue: "15th International Conference of the Financial Engineering and Banking Society (FEBS), Florence School of Banking and Finance, European University Institute, Florence, Italy"
 talk_type: "Conference presentation"
 paperurl: '/research/transformer-market-prediction'
 excerpt: 'We apply a Transformer encoder to forecast daily market returns using lagged market returns over horizons of 5, 20, and 60 days. <br><b>Co-authors:</b> Yufeng Han (UNC Charlotte), Guofu Zhou (Washington University in St. Louis)'

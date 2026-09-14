@@ -7,6 +7,7 @@ excerpt: 'We apply a Transformer encoder to forecast daily market returns using 
 date: 2025-12-25
 venue: 'Working Paper'
 paperurl: 'https://rhuang11.github.io/files/transformers/202509a_HHH.pdf'
+ssrnurl: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6835039'
 codeurl: 'https://nbviewer.org/urls/rhuang11.github.io/files/transformers/CRSPMKT_NN_Rolling_5.ipynb'
 ---
 

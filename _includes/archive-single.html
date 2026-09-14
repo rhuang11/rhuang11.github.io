@@ -70,6 +70,14 @@
       {% if links != "" %}{% assign links = links | append: " | " %}{% endif %}
       {% assign links = links | append: '<a href="' | append: post.codeurl | append: '">Download Sample Code</a>' %}
     {% endif %}
+    {% if post.ssrnurl %}
+      {% if links != "" %}{% assign links = links | append: " | " %}{% endif %}
+      {% assign links = links | append: '<a href="' | append: post.ssrnurl | append: '">SSRN</a>' %}
+    {% endif %}
+    {% if post.repourl %}
+      {% if links != "" %}{% assign links = links | append: " | " %}{% endif %}
+      {% assign links = links | append: '<a href="' | append: post.repourl | append: '">Repository Record</a>' %}
+    {% endif %}
     {% if links != "" %}
       <p>{{ links }}</p>
     {% endif %}
